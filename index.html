@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>love love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sriracha&display=swap" rel="stylesheet">
+    <style>
+        body {
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+          font-family: "Sriracha", cursive;
+  font-weight: 400;
+  font-style: normal;
+  animation: slideDown 1.5s ease-out;
+  flex-direction: column;
+   background: linear-gradient(
+        135deg,
+        rgb(161, 203, 245),
+        rgb(100, 155, 210),
+        rgb(20, 35, 55)
+    );
+    color: white;
+}
+        
+        .f {
+            display: flex;
+            justify-content: center;
+            
+            
+            align-items: center;
+            flex-direction: column;
+           
+            height: 400px;
+            width: 330px;
+            background: rgba(161, 203, 245, 0.85);
+    border: 5px solid rgb(196, 230, 253);
+    border-radius: 20px;
+
+    color: rgb(15, 35, 55);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.35),
+        0 0 25px rgba(161, 203, 245, 0.5);
+              
+        }
+     
+     
+  
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.q {
+      block-size: 210px;
+      border-radius: 7px;
+      box-shadow: 2px 20px 7px rgb(107, 106, 106);
+}
+.y,
+.l {
+    font-family: "Sriracha", cursive;
+    font-size: 18px;
+    padding: 8px 25px;
+    margin: 10px 5px;
+
+    border-radius: 20px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.y {
+    background-color: rgb(225, 240, 250);
+    color: rgb(30, 60, 85);
+    border: 2px solid rgb(120, 175, 220);
+}
+
+
+.l {
+    background-color: rgb(35, 105, 160);
+    color: white;
+    border: 2px solid rgb(35, 105, 160);
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+.y:hover,
+.l:hover {
+    transform: translateY(-3px);
+}
+
+
+.y:hover {
+    background-color: rgb(196, 225, 245);
+}
+
+.l:hover {
+    background-color: rgb(50, 130, 190);
+    box-shadow:
+        0 0 15px rgba(161, 203, 245, 0.8),
+        0 6px 15px rgba(0, 0, 0, 0.3);
+}
+    </style>
+</head>
+<body>
+    <h1>
+จ๊ะเอ๋
+    </h1>
+    <div class="f">
+        <h1>
+    รับดอกไม้มั้ยย
+</h1>
+   <button class="a"> <img class="q" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWFcQiLbFUSoRHSyTVaMdBIrMh8SLz3l5DmB1DV14itg&s=10" alt=""></button>
+   <div>
+    <button class="l" onclick="goLove()">รับ</button>
+<button class="y" onclick="noClick()">ไม่รับ</button>
+   </div>
+  
+</div>
+<h1>😺😸</h1>
+<script>
+    let size = 18;
+
+    function noClick() {
+        size += 18;
+
+        document.querySelector(".l").style.fontSize = size + "px";
+        document.querySelector(".l").style.padding = 
+            (size / 2) + "px " + size + "px";
+    }
+    function goLove() {
+        window.location.href = "love.html"
+    }
+</script>
+</body>
+</html>
